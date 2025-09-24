@@ -29,7 +29,7 @@ func MakeBuilder() Builder {
 		freq:           1 * sim.GHz,
 		numReqPerCycle: 4,
 		numSets:        1,
-		numWays:        32,
+		numWays:        1048576,
 		pageSize:       4096,
 		numMSHREntry:   4,
 		state:          tlbStateEnable,
